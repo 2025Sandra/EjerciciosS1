@@ -12,10 +12,10 @@ public class TrabajoS1 {
     
     public static void main(String[] args) {
         ProductoController pc = new ProductoController();
-
-        pc.agregarProducto(new Producto(1, "Laptop", 2500, 10));
+        /*Productos a agregar*/
+        pc.agregarProducto(new Producto(1, "Laptop", 1800, 10));
         pc.agregarProducto(new Producto(2, "Mouse", 50, 100));
-
+        /*Listado Productos*/
         pc.listarProductos();
         
         UsuarioController uc = new UsuarioController();
