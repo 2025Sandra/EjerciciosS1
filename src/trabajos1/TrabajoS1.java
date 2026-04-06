@@ -40,6 +40,7 @@ lc.agregarLibro(new Libro("001", "Java Básico", "Juan", true));
 lc.agregarLibro(new Libro("002", "POO Avanzado", "Pedro", true));
 lc.agregarLibro(new Libro("003", "Java Intermedio", "Luis", true));
 lc.agregarLibro(new Libro("004", "Java Avanzado", "Jorge", true));
+lc.agregarLibro(new Libro("005", "Clean Code", "Rodrigo", true));
 
 lc.listarLibros();
 
