@@ -22,6 +22,8 @@ public class TrabajoS1 {
 
 uc.agregarUsuario(new Usuario(1, "Ana", "ana@gmail.com"));
 uc.agregarUsuario(new Usuario(2, "Luis", "luis@gmail.com"));
+uc.agregarUsuario(new Usuario(3, "Jorge", "jorge@gmail.com"));
+uc.agregarUsuario(new Usuario(4, "Daniel", "daniel@gmail.com"));
 
 uc.listarUsuarios();
 
